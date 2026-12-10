@@ -360,4 +360,4 @@ fun ClubScreen(vm: VM, c: Club) {
         OutlinedButton(onClick = { exp.launch("fc27_backup.json") }, Modifier.fillMaxWidth()) { Text("Exportar backup (JSON)") }
         OutlinedButton(onClick = { imp.launch(arrayOf("*/*")) }, Modifier.fillMaxWidth()) { Text("Importar backup (JSON)") }
     }
-}
+}app/src/main/java/com/fc27/coach/UI.kt
