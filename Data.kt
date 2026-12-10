@@ -165,4 +165,4 @@ class VM(app: Application) : AndroidViewModel(app) {
             toast.value = "${list.size} jogadores importados."
         }.onFailure { toast.value = "JSON inválido." }
     }
-}
+} app/src/main/java/com/fc27/coach/Data.kt
