@@ -11,4 +11,4 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent { Theme { App(vm) } }
     }
-}
+} app/src/main/java/com/fc27/coach/MainActivity.kt
