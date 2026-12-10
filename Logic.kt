@@ -159,4 +159,4 @@ object OcrParser {
             } ?: base.contract,
         )
     }
-}
+}app/src/main/java/com/fc27/coach/Logic.kt
